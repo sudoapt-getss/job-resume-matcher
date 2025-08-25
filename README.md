@@ -12,5 +12,5 @@ The **Resume-Job Matcher** is a tool that compares resumes with job descriptions
 ##  Installation
 1. Clone the repository:
 
-   git clone https://github.com/riddhitaharabadkar/resume-job-matcher.git
+   git clone https://github.com/sudoapt-getss/job-resume-matcher.git
    cd resume-job-matcher
